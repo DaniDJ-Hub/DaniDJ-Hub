@@ -40,7 +40,7 @@ Construyo sistemas backend orientados a eventos en **Java** y **Spring Boot**, y
 daniel.dev:
   role: "Software Engineer"
   focus: [Backend, Distributed Systems, Full-Stack]
-  stack: [Java, Spring Boot, Next.js, TypeScript]
+  stack: [Java, Spring Boot, Python, Next.js, TypeScript]
   status: "Aprendiendo Spring Framework 6 a fondo"
 ```
 
