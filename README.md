@@ -259,7 +259,7 @@ DevOps / Cloud        ██████████░░░░░░░░░�
 
 ## 🎯 Actualmente
 
-- 🔨 **Construyendo** — <!-- PENDIENTE: proyecto activo, objetivo en una línea y estado. -->
+- 🔨 **Construyendo** — <!-- PENDIENTE : proyecto activo, objetivo en una línea y estado. -->
 - 🌱 **Aprendiendo** — Spring Framework 6 y Spring Boot 3 a fondo; el temario está reconstruido como juego en [Spring Boot Quest](https://github.com/DaniDJ-Hub/Spring-Boot-Quest)
 - 🧭 **Siguiente foco** — despliegue en la nube y diseño de sistemas
 - 💬 **Pregúntame sobre** — Arquitectura de microservicios o Next.js App Router
