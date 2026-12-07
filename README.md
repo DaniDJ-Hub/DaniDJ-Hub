@@ -50,7 +50,7 @@ daniel.dev:
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F172A&height=3&width=100%25" />
 
-## 🛰️ Sistemas distribuidos y backend
+## 🛰️ Sistemas distribuidos y backend.
 
 Dos plataformas construidas para practicar patrones reales de sistemas distribuidos.
 
