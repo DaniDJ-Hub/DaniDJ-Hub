@@ -63,7 +63,7 @@ Dos plataformas construidas para practicar patrones reales de sistemas distribui
 <tr>
 <td width="50%" valign="top">
 
-### 📡 Twitter Stream Analytics
+### 📡 Twitter Stream Analytics.
 *Analítica de streams en tiempo real*
 
 Un stream continuo alimenta a la vez búsqueda full-text y analítica agregada, sin que un consumidor lento frene al otro ni al productor.
