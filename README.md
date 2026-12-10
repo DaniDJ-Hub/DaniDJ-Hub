@@ -323,7 +323,7 @@ Participación en Torneo Local de Programación
 
 </div>
 
-## 📫 Contacto
+## 📫 Contacto.
 
 <div align="center">
 
