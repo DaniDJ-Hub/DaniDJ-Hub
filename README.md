@@ -121,7 +121,7 @@ Esquema relacional PostgreSQL de 14 entidades. Lecturas paginadas desde Server C
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F172A&height=3&width=100%25" />
 
-## 🚀 Producto y full-stack
+## 🚀 Producto y full-stack.
 
 <table width="100%">
 <tr>
