@@ -87,7 +87,7 @@ Publicación en Kafka con Avro y Schema Registry, procesamiento con **Kafka Stre
 </td>
 <td width="50%" valign="top">
 
-### 📦 PaperFlow
+### 📦 PaperFlow.
 *Inventario y punto de venta para papelerías*
 
 Esquema relacional PostgreSQL de 14 entidades. Lecturas paginadas desde Server Components y mutaciones desde Client Components contra Supabase, con **Row Level Security** como capa de autorización en lugar de una API REST intermedia.
