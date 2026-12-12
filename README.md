@@ -224,7 +224,7 @@ Retos de código, debugging con stack traces reales, decisiones de arquitectura 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F172A&height=3&width=100%25" />
 
-## 🧰 Stack tecnológico
+## 🧰 Stack tecnológico.
 
 <div align="center">
 
