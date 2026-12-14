@@ -187,7 +187,7 @@ Modelo de datos relacional en Django ORM con 9 entidades, panel admin personaliz
 </td>
 <td width="50%" valign="top">
 
-### 🎮 Spring Boot Quest
+### 🎮 Spring Boot Quest.
 *Juego educativo para aprender Spring Boot*
 
 Retos de código, debugging con stack traces reales, decisiones de arquitectura y batallas finales por módulo. Quince mundos derivados del temario real de un curso, sin backend.
