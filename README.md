@@ -127,7 +127,7 @@ Esquema relacional PostgreSQL de 14 entidades. Lecturas paginadas desde Server C
 <tr>
 <td width="50%" valign="top">
 
-### 🦁 Zoológico La Trinitaria
+### 🦁 Zoológico La Trinitaria.
 *Boletaje con códigos QR*
 
 Venta, generación y validación de boletos con lector de cámara, persistencia en SQLite y autenticación por cookies HMAC. El proyecto donde más trabajé calidad y entrega: pruebas con Vitest, carga con JMeter, colección Postman y **CI/CD** que ejecuta typecheck, lint, pruebas, build y publicación de imagen Docker.
